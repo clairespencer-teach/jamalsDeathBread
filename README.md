@@ -2,4 +2,7 @@
 Jamal eats poisons bread with raisins.
 
 
-Help jamal know what bread is safe.
+Help Jamal know what bread is safe.
+Please Take out all the rasins.
+
+Dipper is his best friend.
